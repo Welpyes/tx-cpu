@@ -5,6 +5,10 @@ But using some ADB magic and some tinkering htop(or any system monitoring tool) 
 
 ## Pre-requisites
 
+> [!NOTE]
+> This is not a guide on how to setup termux completely!!!
+
+
 * Shizuku app
 * USB debugging enabled in Shizuku
 * Termux
@@ -37,32 +41,7 @@ cp /sdcard/Download/rish* $PREFIX/bin
 chmod +x $PREFIX/rish
 ```
 
-### Termux and htop setup
-
-> [!WARNING]
-> This is not a guide on how to setup termux completely!!!
-
-#### (OPTIONAL) C based daemon
-
-Why this is a nicer alternative to shell based forwarding:
-- No sleep subprocess spawned every iteration, the C program uses sleep() syscall directly
-- No shell overhead per iteration
-- fread/fwrite is faster than cat forking a new process each second
-- More stable as a daemon
-
-first, install `base-devel` package to get the C program compiled
-```
-pkg i base-devel -y
-```
-
-then just clone this repo compile and install the binary and the script
-```
-git clone https://github.com/welpyes/tx-cpu.git
-cd tx-cpu
-make install
-```
-
-#### Htop setup
+### Htop setup
 
 clone the Htop repository
 ```
