@@ -19,16 +19,16 @@ But using some ADB magic and some tinkering htop(or any system monitoring tool) 
 
 Now to start. export the necessary files from Shizuku to somewhere termux can access.
 
-![image here]()
-![image here]()
+![image here](shizuku1.jpg)
+![image here](shizuku2.jpg)
 
 You can export it either to the `Downloads`(Make sure termux have storage permissions) directory or to Termux directly.
 
-![image here]()
+![image here](export-files.jpg)
 
-After you exported those files, you **NEED** to edit the `"PKG"` value to `"com.termux"`.
+After you exported those files, you **NEED** to edit the `"PKG"` value to `"com.termux"` in the `rish` file.
 
-![image here]()
+![image here](edit-name.jpg)
 
 and place them to where termux can execute them freely(AKA `$PATH` directories)
 
@@ -101,7 +101,7 @@ after that just build the project:
 make install
 ```
 
-## Running the cpu stat
+## Running the cpu stat & htop
 
 **If you used C program, Skip step 1 step**
 1. Download the script 
