@@ -8,6 +8,7 @@ if [ ! -f ${TMPDIR}/statd ]; then
     echo "No cpu stat daemon found, falling back to shell"
     USE_SHELL=1
   else
+    rm ${TMPDIR}/statd
     cp ${TERMUX_DIR}/statd ${TMPDIR}/statd
     chmod +x ${TMPDIR}/statd
   fi

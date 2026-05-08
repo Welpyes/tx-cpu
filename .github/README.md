@@ -104,6 +104,9 @@ make install
 ## Running the cpu stat
 
 **If you used C program, Skip step 1 step**
-1. Download the script `curl -o /sdcard/Android/data/com.termux/script.sh`
+1. Download the script 
+```
+curl -L -A "curl" -o /sdcard/Android/data/com.termux/script.sh https://github.com/Welpyes/tx-cpu/raw/refs/heads/dev/script.sh
+```
 2. run `rish -c "/sdcard/Android/data/com.termux/filename"` and make sure to keep it in foreground. open up another termux tab and put it there if possible.
 3. run htop
