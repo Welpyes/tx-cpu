@@ -1,7 +1,7 @@
 # CPU stat in Termux
 
 `/proc/stat` is normally not available for Termux to see.
-But using some ADB magic and some tinkering htop(or any system monitoring tool) can work without heavy patching or emulating cpu usage!
+But using some ADB magic and some tinkering, htop(or any system monitoring tool) can work without heavy patching or emulating cpu usage!
 
 ## Pre-requisites
 
@@ -10,7 +10,7 @@ But using some ADB magic and some tinkering htop(or any system monitoring tool) 
 
 
 * Shizuku app
-* USB debugging enabled in Shizuku
+* ADB debugging enabled in Shizuku
 * Termux
 * git
 
@@ -19,7 +19,7 @@ But using some ADB magic and some tinkering htop(or any system monitoring tool) 
 ### Shizuku and/or rish setup
 
 > [!WARNING]
-> If you dont havent gave USB debugging perms to the Shizuku please follow [this guide](https://shizuku.rikka.app/guide/setup/#start-shizuku).
+> If you dont havent gave debugging perms to the Shizuku please follow [this guide](https://shizuku.rikka.app/guide/setup/#start-shizuku).
 
 Now to start. export the necessary files from Shizuku to somewhere termux can access.
 
@@ -82,10 +82,9 @@ make install
 
 ## Running the cpu stat & htop
 
-**If you used C program, Skip step 1 step**
 1. Download the script 
 ```
 curl -L -A "curl" -o /sdcard/Android/data/com.termux/script.sh https://github.com/Welpyes/tx-cpu/raw/refs/heads/dev/script.sh
 ```
-2. run `rish -c "/sdcard/Android/data/com.termux/filename"` and make sure to keep it in foreground. open up another termux tab and put it there if possible.
+2. run `rish -c "/sdcard/Android/data/com.termux/script.sh"` and make sure to keep it in foreground. open up another termux tab and put it there if possible.
 3. run htop
